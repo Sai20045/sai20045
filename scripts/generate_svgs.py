@@ -1,12 +1,13 @@
 """Generate the animated SVG assets for the profile README.
 
 Usage (from the repo root):  python scripts/generate_svgs.py .
-Edit the text constants below and re-run to update the images.
+Needs assets/portrait.jpg. Edit the text constants below and re-run.
 
 Design: "bento grid" cards on a deep-navy canvas, blue -> teal accent,
 amber for anything live. Every element is visible by default; animations
 only add motion, so the images still read well if animation is paused.
 """
+import base64
 import math
 import random
 import sys
@@ -25,7 +26,6 @@ SANS = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, 
 MONO = "'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', monospace"
 
 NAME = "Sai Pradeep S"
-INITIALS = "SP"
 ROLE = "Full Stack Developer"
 LATEST_ORG = "Saveyoo"
 LATEST_ROLE = "Full Stack Developer Intern"
@@ -131,14 +131,8 @@ for col in range(9):
         squares += (f'<rect x="{x}" y="{y}" width="13" height="13" rx="3.5" fill="{hi}" opacity="0.15">'
                     f'<animate attributeName="opacity" values="0.12;0.9;0.12" dur="{dur:.1f}s" begin="-{beg:.1f}s" repeatCount="indefinite"/></rect>')
 
-# monogram tile: orbiting dots around the initials
-MCX, MCY = 174, 214
-orbit = ""
-for i, (r, d, col) in enumerate([(104, 14, A), (104, 14, B), (126, 22, LIVE), (82, 10, B)]):
-    start = i * 90
-    orbit += (f'<g><circle cx="{MCX + r}" cy="{MCY}" r="{5 if i < 3 else 3.5}" fill="{col}" filter="url(#glow)"/>'
-              f'<animateTransform attributeName="transform" type="rotate" from="{start} {MCX} {MCY}" '
-              f'to="{start + (360 if i % 2 == 0 else -360)} {MCX} {MCY}" dur="{d}s" repeatCount="indefinite"/></g>')
+# photo tile: assets/portrait.jpg (embedded so the SVG is self-contained)
+PORTRAIT = base64.b64encode((ASSETS / "portrait.jpg").read_bytes()).decode()
 
 # browser mock with a scrolling dashboard (latest-role tile)
 BX, BY, BW, BH = 612, 272, 120, 164
@@ -176,28 +170,24 @@ for r, row in enumerate(stack_rows):
         k += 1
 
 hero = f"""
-<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{NAME}, {ROLE}">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{NAME}, {ROLE}">
   <defs>{defs_common()}
     <clipPath id="card"><rect width="{W}" height="{H}" rx="30"/></clipPath>
     <clipPath id="screen"><rect x="{BX + 3}" y="{BY + 30}" width="{BW - 6}" height="{BH - 33}" rx="8"/></clipPath>
-    <radialGradient id="core"><stop offset="0" stop-color="{A}" stop-opacity="0.35"/><stop offset="1" stop-color="{A}" stop-opacity="0"/></radialGradient>
+    <clipPath id="photo"><rect x="24" y="24" width="300" height="432" rx="22"/></clipPath>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.55" stop-color="{BG}" stop-opacity="0"/><stop offset="1" stop-color="{BG}" stop-opacity="0.92"/>
+    </linearGradient>
   </defs>
   <g clip-path="url(#card)">
     {canvas(W, H, 1)}
 
-    <!-- A · monogram -->
-    {tile(24, 24, 300, 432)}
-    <circle cx="{MCX}" cy="{MCY}" r="120" fill="url(#core)">
-      <animate attributeName="r" values="105;128;105" dur="4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="{MCX}" cy="{MCY}" r="104" fill="none" stroke="{LINE}" stroke-width="1.5"/>
-    <circle cx="{MCX}" cy="{MCY}" r="126" fill="none" stroke="{LINE}" stroke-dasharray="3 7"/>
-    <circle cx="{MCX}" cy="{MCY}" r="82" fill="{PANEL2}" stroke="url(#brand)" stroke-width="2.5"/>
-    <circle cx="{MCX}" cy="{MCY}" r="92" fill="none" stroke="url(#brand)" stroke-width="1.5" stroke-dasharray="40 18" opacity="0.7">
-      <animateTransform attributeName="transform" type="rotate" from="0 {MCX} {MCY}" to="360 {MCX} {MCY}" dur="24s" repeatCount="indefinite"/>
-    </circle>
-    {orbit}
-    <text x="{MCX}" y="{MCY + 24}" text-anchor="middle" class="sans" font-size="68" font-weight="800" letter-spacing="-2" fill="url(#ab)">{INITIALS}</text>
+    <!-- A · photo -->
+    <g clip-path="url(#photo)">
+      <image href="data:image/jpeg;base64,{PORTRAIT}" xlink:href="data:image/jpeg;base64,{PORTRAIT}" x="24" y="24" width="300" height="432" preserveAspectRatio="xMidYMin slice"/>
+      <rect x="24" y="24" width="300" height="432" fill="url(#shade)"/>
+    </g>
+    <rect x="24" y="24" width="300" height="432" rx="22" fill="none" stroke="{LINE}"/>
     <g>
       <rect x="40" y="40" width="112" height="28" rx="14" fill="{BG}" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.15"/>
       <text x="96" y="58.5" text-anchor="middle" class="mono" font-size="11" font-weight="700" letter-spacing="1.5" fill="{INK}">CHENNAI · IN</text>

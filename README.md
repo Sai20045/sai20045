@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg?v=1" width="100%" alt="Sai Pradeep S, Full Stack Developer. React.js, Node.js and Python."/>
+  <img src="./assets/hero.svg?v=2" width="100%" alt="Sai Pradeep S, Full Stack Developer. React.js, Node.js and Python."/>
 </p>
 
 <p align="center">
