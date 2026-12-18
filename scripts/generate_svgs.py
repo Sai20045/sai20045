@@ -27,6 +27,7 @@ MONO = "'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mon
 
 NAME = "Sai Pradeep S"
 ROLE = "Full Stack Developer"
+ROLE2 = "AI Engineer"
 LATEST_ORG = "Saveyoo"
 LATEST_ROLE = "Full Stack Developer Intern"
 LATEST_DATES = "Sep — Dec 2026"
@@ -170,7 +171,7 @@ for r, row in enumerate(stack_rows):
         k += 1
 
 hero = f"""
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{NAME}, {ROLE}">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{NAME}, {ROLE} | {ROLE2}">
   <defs>{defs_common()}
     <clipPath id="card"><rect width="{W}" height="{H}" rx="30"/></clipPath>
     <clipPath id="screen"><rect x="{BX + 3}" y="{BY + 30}" width="{BW - 6}" height="{BH - 33}" rx="8"/></clipPath>
@@ -202,7 +203,7 @@ hero = f"""
     {tile(340, 24, 836, 212, live=True)}
     {label(372, 70, "// HELLO WORLD, I'M", B)}
     <text x="368" y="138" class="sans" font-size="66" font-weight="800" letter-spacing="-1.5" fill="url(#shimmer)">{NAME}</text>
-    <text x="372" y="178" class="sans" font-size="22" font-weight="700" fill="{INK}">{ROLE}</text>
+    <text x="372" y="178" class="sans" font-size="22" font-weight="700" fill="{INK}">{ROLE}<tspan fill="{DIM}" font-weight="500">  |  </tspan>{ROLE2}</text>
     <text x="372" y="212" class="mono" font-size="13.5" fill="{MUTED}">&gt; building fast, reliable full-stack web apps<tspan fill="{B}">_<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></tspan></text>
     {squares}
     {label(1004, 145, "COMMITTING DAILY")}
