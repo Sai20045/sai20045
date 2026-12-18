@@ -47,9 +47,10 @@ const sai = {
   frontend:  ['React.js', 'TypeScript',
               'Tailwind CSS'],
   backend:   ['Node.js', 'Express.js',
-              'Django', 'FastAPI'],
+              'Python', 'Django',
+              'FastAPI'],
   databases: ['PostgreSQL', 'MySQL',
-              'MongoDB'],
+              'SQL'],
 
   education: 'B.E. CSE · CGPA 8.05',
   openTo:    'Full Stack / AI roles',
