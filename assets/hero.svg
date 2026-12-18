@@ -122,74 +122,82 @@
       <g>
         <rect x="790" y="318" width="94" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
         <rect x="790" y="318" width="94" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="6.3s" begin="0.0s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="7.0s" begin="0.0s" repeatCount="indefinite"/>
         </rect>
         <circle cx="805" cy="334" r="4" fill="#61DAFB"/>
         <text x="815" y="338.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">React.js</text>
       </g>
       <g>
-        <rect x="893.48" y="318" width="86" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
-        <rect x="893.48" y="318" width="86" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="6.3s" begin="0.7s" repeatCount="indefinite"/>
+        <rect x="893.48" y="318" width="111" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
+        <rect x="893.48" y="318" width="111" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="7.0s" begin="0.7s" repeatCount="indefinite"/>
         </rect>
-        <circle cx="908.48" cy="334" r="4" fill="#8CC84B"/>
-        <text x="918.48" y="338.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">Node.js</text>
+        <circle cx="908.48" cy="334" r="4" fill="#3178C6"/>
+        <text x="918.48" y="338.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">TypeScript</text>
       </g>
       <g>
-        <rect x="988.9" y="318" width="86" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
-        <rect x="988.9" y="318" width="86" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="6.3s" begin="1.4s" repeatCount="indefinite"/>
+        <rect x="1013.08" y="318" width="94" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
+        <rect x="1013.08" y="318" width="94" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="7.0s" begin="1.4s" repeatCount="indefinite"/>
         </rect>
-        <circle cx="1003.9" cy="334" r="4" fill="#E5E7EB"/>
-        <text x="1013.9" y="338.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">Express</text>
+        <circle cx="1028.08" cy="334" r="4" fill="#38BDF8"/>
+        <text x="1038.08" y="338.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">Tailwind</text>
       </g>
       <g>
-        <rect x="790" y="360" width="78" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
-        <rect x="790" y="360" width="78" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="6.3s" begin="2.1s" repeatCount="indefinite"/>
+        <rect x="790" y="360" width="86" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
+        <rect x="790" y="360" width="86" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="7.0s" begin="2.1s" repeatCount="indefinite"/>
         </rect>
-        <circle cx="805" cy="376" r="4" fill="#FFD43B"/>
-        <text x="815" y="380.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">Python</text>
+        <circle cx="805" cy="376" r="4" fill="#8CC84B"/>
+        <text x="815" y="380.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">Node.js</text>
       </g>
       <g>
-        <rect x="877.36" y="360" width="78" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
-        <rect x="877.36" y="360" width="78" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="6.3s" begin="2.8s" repeatCount="indefinite"/>
+        <rect x="885.42" y="360" width="86" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
+        <rect x="885.42" y="360" width="86" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="7.0s" begin="2.8s" repeatCount="indefinite"/>
         </rect>
-        <circle cx="892.36" cy="376" r="4" fill="#44B78B"/>
-        <text x="902.36" y="380.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">Django</text>
+        <circle cx="900.42" cy="376" r="4" fill="#E5E7EB"/>
+        <text x="910.42" y="380.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">Express</text>
       </g>
       <g>
-        <rect x="964.72" y="360" width="86" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
-        <rect x="964.72" y="360" width="86" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="6.3s" begin="3.5s" repeatCount="indefinite"/>
+        <rect x="980.8399999999999" y="360" width="78" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
+        <rect x="980.8399999999999" y="360" width="78" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="7.0s" begin="3.5s" repeatCount="indefinite"/>
         </rect>
-        <circle cx="979.72" cy="376" r="4" fill="#05998B"/>
-        <text x="989.72" y="380.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">FastAPI</text>
+        <circle cx="995.8399999999999" cy="376" r="4" fill="#44B78B"/>
+        <text x="1005.8399999999999" y="380.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">Django</text>
       </g>
       <g>
-        <rect x="790" y="402" width="111" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
-        <rect x="790" y="402" width="111" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="6.3s" begin="4.2s" repeatCount="indefinite"/>
+        <rect x="1068.1999999999998" y="360" width="86" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
+        <rect x="1068.1999999999998" y="360" width="86" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="7.0s" begin="4.2s" repeatCount="indefinite"/>
         </rect>
-        <circle cx="805" cy="418" r="4" fill="#699ECA"/>
-        <text x="815" y="422.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">PostgreSQL</text>
+        <circle cx="1083.1999999999998" cy="376" r="4" fill="#05998B"/>
+        <text x="1093.1999999999998" y="380.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">FastAPI</text>
       </g>
       <g>
-        <rect x="909.6" y="402" width="111" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
-        <rect x="909.6" y="402" width="111" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="6.3s" begin="4.9s" repeatCount="indefinite"/>
+        <rect x="790" y="402" width="78" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
+        <rect x="790" y="402" width="78" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="7.0s" begin="4.9s" repeatCount="indefinite"/>
         </rect>
-        <circle cx="924.6" cy="418" r="4" fill="#3178C6"/>
-        <text x="934.6" y="422.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">TypeScript</text>
+        <circle cx="805" cy="418" r="4" fill="#FFD43B"/>
+        <text x="815" y="422.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">Python</text>
       </g>
       <g>
-        <rect x="1029.2" y="402" width="94" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
-        <rect x="1029.2" y="402" width="94" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
-          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="6.3s" begin="5.6s" repeatCount="indefinite"/>
+        <rect x="877.36" y="402" width="111" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
+        <rect x="877.36" y="402" width="111" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="7.0s" begin="5.6s" repeatCount="indefinite"/>
         </rect>
-        <circle cx="1044.2" cy="418" r="4" fill="#38BDF8"/>
-        <text x="1054.2" y="422.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">Tailwind</text>
+        <circle cx="892.36" cy="418" r="4" fill="#699ECA"/>
+        <text x="902.36" y="422.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">PostgreSQL</text>
+      </g>
+      <g>
+        <rect x="996.96" y="402" width="54" height="32" rx="10" fill="#141B2E" stroke="#222B45"/>
+        <rect x="996.96" y="402" width="54" height="32" rx="10" fill="none" stroke="url(#brand)" stroke-width="1.5" opacity="0">
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.06;0.16;1" dur="7.0s" begin="6.3s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="1011.96" cy="418" r="4" fill="#F29111"/>
+        <text x="1021.96" y="422.5" class="mono" font-size="13" font-weight="600" fill="#F3F6FC">SQL</text>
       </g>
 
     <rect x="1" y="1" width="1198" height="478" rx="30" fill="none" stroke="#222B45"/>

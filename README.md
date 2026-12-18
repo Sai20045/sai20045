@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg?v=2" width="100%" alt="Sai Pradeep S, Full Stack Developer. React.js, Node.js and Python."/>
+  <img src="./assets/hero.svg?v=3" width="100%" alt="Sai Pradeep S, Full Stack Developer. React.js, Node.js and Python."/>
 </p>
 
 <p align="center">
@@ -99,7 +99,7 @@ const sai = {
 <img src="./assets/h-stack.svg?v=1" width="100%" alt="04 Tech Stack"/>
 
 <p align="center">
-  <img src="./assets/stack-marquee.svg?v=1" width="100%" alt="Python, JavaScript, TypeScript, React.js, Node.js, Express.js, Django, FastAPI, HTML5, CSS3, PostgreSQL, MySQL, MongoDB, Tailwind CSS, Bootstrap, REST APIs, Swagger, Git, Figma, Vercel"/>
+  <img src="./assets/stack-marquee.svg?v=2" width="100%" alt="Python, JavaScript, TypeScript, React.js, Node.js, Express.js, Django, FastAPI, HTML5, CSS3, PostgreSQL, SQL, MySQL, MongoDB, Tailwind CSS, Bootstrap, REST APIs, Swagger, Git, Figma, Vercel"/>
 </p>
 
 <p align="center">

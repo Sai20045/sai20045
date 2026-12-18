@@ -147,11 +147,11 @@ for i in range(16):  # 8 unique rows drawn twice for a seamless loop
              f'<rect x="{BX + BW - 34}" y="{ry + 5}" width="18" height="6" rx="3" fill="{col}" opacity="0.35"/>')
 
 # stack chips with a highlight that travels chip to chip
-stack_rows = [["React.js", "Node.js", "Express"], ["Python", "Django", "FastAPI"], ["PostgreSQL", "TypeScript", "Tailwind"]]
+stack_rows = [["React.js", "TypeScript", "Tailwind"], ["Node.js", "Express", "Django", "FastAPI"], ["Python", "PostgreSQL", "SQL"]]
 dotcol = {"React.js": "#61DAFB", "Node.js": "#8CC84B", "Express": "#E5E7EB", "Python": "#FFD43B",
           "Django": "#44B78B", "FastAPI": "#05998B", "PostgreSQL": "#699ECA", "TypeScript": "#3178C6",
-          "Tailwind": "#38BDF8"}
-chips, k, n = "", 0, 9
+          "Tailwind": "#38BDF8", "SQL": "#F29111"}
+chips, k, n = "", 0, sum(len(r) for r in stack_rows)
 for r, row in enumerate(stack_rows):
     x = 790
     for name in row:
@@ -330,7 +330,7 @@ write("experience.svg", experience)
 row1 = [("Python", "#FFD43B"), ("JavaScript", "#F7DF1E"), ("TypeScript", "#3178C6"), ("React.js", "#61DAFB"),
         ("Node.js", "#8CC84B"), ("Express.js", "#E5E7EB"), ("Django", "#44B78B"), ("FastAPI", "#05998B"),
         ("HTML5", "#E34F26"), ("CSS3", "#2965F1")]
-row2 = [("PostgreSQL", "#699ECA"), ("MySQL", "#4479A1"), ("MongoDB", "#47A248"), ("Tailwind CSS", "#38BDF8"),
+row2 = [("PostgreSQL", "#699ECA"), ("SQL", "#F29111"), ("MySQL", "#4479A1"), ("MongoDB", "#47A248"), ("Tailwind CSS", "#38BDF8"),
         ("Bootstrap", "#7952B3"), ("REST APIs", B), ("Swagger", "#85EA2D"), ("Git", "#F05032"),
         ("Figma", "#F24E1E"), ("Vercel", "#FFFFFF")]
 
